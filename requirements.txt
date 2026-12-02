@@ -1,0 +1,8 @@
+# Tkinter, json, random and time come with Python (3.14 was used).
+# Activities 01-03, 05 and 06 only need matplotlib; 04_tsne needs everything.
+matplotlib>=3.11
+numpy>=2.5
+pandas>=3.0
+scikit-learn>=1.9
+kagglehub>=1.0
+ipykernel>=7.4   # run the notebook in Jupyter / VS Code
